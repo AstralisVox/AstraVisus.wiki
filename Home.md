@@ -52,5 +52,5 @@ I have spent some time setting up a discord server that you are welcome to join 
 
 ### Spigot
 
-Of course, we have the normal contact method of using the SpigotMC website or McMarket website. You can locate my profile here: https://www.spigotmc.org/members/omegaweapondev.14953/, Feel free to privately message me about anything related to any of my plugins.
+Of course, we have the normal contact method of using the SpigotMC website or McMarket website. You can locate my profile here: https://www.spigotmc.org/members/astralisvox.14953/, Feel free to privately message me about anything related to any of my plugins.
 
