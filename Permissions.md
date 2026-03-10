@@ -1,5 +1,6 @@
 ![Banner](https://i.imgur.com/oDGJPhT.png)
 
+# Commands
 | Command | Description |
 | ------- | ----------- |
 | /astravisus | The default plugin command. |
@@ -12,7 +13,7 @@
 | /nightvision list | The command used to display a list of all players with nightvision enabled |
 | /nightvision temp <player> <duration> | The command used to set nightvision temporarily | 
 
-
+# Permissions
 | Permission | Description |
 | ------- | ----------- |
 | astravisus.admin | Grants access to all the permissions below. |
