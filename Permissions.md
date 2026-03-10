@@ -1,82 +1,30 @@
-commands:
-  astravisus:
-    description: Main plugin command
-    aliases: [av,avisus, astrav]
-    usage: /astravisus
+![Banner](https://i.imgur.com/oDGJPhT.png)
 
-  nightvision:
-    description: Main command to control nightvision
-    aliases:
-      - nv
-      - nvision
-      - nightv
-    usage: /nightvision on|off|list
-    permission: astravisus.nightvision.toggle
-    permission-message: "&cYou do not have permission to use this command."
+| Command | Description |
+| ------- | ----------- |
+| /astravisus | The default plugin command. |
+| /astravisus reload | The command used to reload the plugin. |
+| /astravisus help | The command used to display all the plugin commands. |
+| /astravisus debug | The command to display useful debugging information for when issues come up. |
+| /nightvision | The command used to toggle your own nightvision on & off. |
+| /nightvision <player> | The command used to toggle nightvision for other players. |
+| /nightvision global Add/Remove | The command used to toggle nightvision for all online players |
+| /nightvision list | The command used to display a list of all players with nightvision enabled |
+| /nightvision temp <player> <duration> | The command used to set nightvision temporarily | 
 
-permissions:
-  astravisus.admin:
-    description: The wildcard permission to grant all plugin permissions
-    default: op
-    children:
-      astravisus.reload: true
-      astravisus.nightvision.admin: true
-      astravisus.updates: true
 
-  astravisus.nightvision.admin:
-    description: The wildcard permission for give all nightvision permissions
-    default: op
-    children:
-      astravisus.nightvision.toggle: true
-      astravisus.nightvision.toggle.others: true
-      astravisus.nightvision.global: true
-      astravisus.nightvision.list: true
-      astravisus.nightvision.login: true
-      astravisus.nightvision.keepondeath: true
-      astravisus.nightvision.cost.bypass: true
-      astravisus.nightvision.world.bypass: true
-      astravisus.nightvision.temp: true
-
-  astravisus.reload:
-    description: The permission to use the reload command for the plugin
-    default: op
-
-  astravisus.updates:
-    description: The permission used to receive plugin update notifications.
-    default: op
-
-  astravisus.nightvision.toggle:
-    description: The main permission to allow users to toggle nightvision on and off.
-    default: op
-
-  astravisus.nightvision.toggle.others:
-    description: The permission used to toggle nightvision for other players.
-    default: op
-
-  astravisus.nightvision.global:
-    description: The permission used to toggle nightvision for all online players.
-    default: op
-
-  astravisus.nightvision.list:
-    description: The permission used to see who has nightvision enabled.
-    default: op
-
-  astravisus.nightvision.login:
-    description: The permission used to keep nightvision active when you login/logout.
-    default: op
-
-  astravisus.nightvision.keepondeath:
-    description: The permission used to keep nightvision active after you die.
-    default: op
-
-  astravisus.nightvision.cost.bypass:
-    description: The permission used to bypass the cost for using nightvision (if enabled).
-    default: op
-
-  astravisus.nightvision.world.bypass:
-    description: Permission used to bypass the world change feature
-    default: op
-
-  astravisus.nightvision.temp:
-    description: The permission used to set temporary night vision
-    default: op
+| Permission | Description |
+| ------- | ----------- |
+| astravisus.admin | Grants access to all the permissions below. |
+| astravisus.reload | Grants access to the reload command. |
+| astravisus.debug | Grants access to the debug command. |
+| astravisus.updates | Grants access to view plugin update messages in-game. |
+| astravisus.nightvision.toggle | Grants access to toggle nightvision for yourself. |
+| astravisus.nightvision.toggle.others | Grants access to toggle nightvision for others. |
+| astravisus.nightvision.list | Grants access to the nightvision list command. |
+| astravisus.nightvision.cost.bypass| Grants access to bypass the cost for using the nightvision command. |
+| astravisus.nightvision.world.bypass | Grants access to bypass the disable worlds feature. |
+| astravisus.nightvision.keepondeath | Grants access to keep nightvision when you die. |
+| astravisus.nightvision.login | Grants access to keep nightivision when you login/logout. |
+| astravisus.nightvision.global | Grants access to toggle nightvision for all online players. |
+| astravisus.nightvision.temp | Grants access to toggle nightvision for a set duration. |
